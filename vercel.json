@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/bot(.*)", "destination": "/api/tg?p=/bot$1" }
+  ]
+}
